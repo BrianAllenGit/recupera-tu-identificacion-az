@@ -1,0 +1,13 @@
+axe es 390px: 0 violations, 40 rules passed, 0 incomplete, errors: 0
+axe es 1280px: 0 violations, 40 rules passed, 0 incomplete, errors: 0
+overflow es 320px: scrollWidth 320 vs 320, past edge: 0, small tap targets: 0 OK
+overflow es 390px: scrollWidth 390 vs 390, past edge: 0, small tap targets: 0 OK
+overflow es 768px: scrollWidth 768 vs 768, past edge: 0, small tap targets: 0 OK
+axe en 390px: 0 violations, 40 rules passed, 0 incomplete, errors: 0
+axe en 1280px: 0 violations, 40 rules passed, 0 incomplete, errors: 0
+overflow en 320px: scrollWidth 320 vs 320, past edge: 0, small tap targets: 0 OK
+overflow en 390px: scrollWidth 390 vs 390, past edge: 0, small tap targets: 0 OK
+overflow en 768px: scrollWidth 768 vs 768, past edge: 0, small tap targets: 0 OK
+language toggle: OK ["en","?lang=en","No ID in Arizona: which paper first, costs and free help","none"] ["es",""]
+no JavaScript: English block visible = true
+RESULT: PASS

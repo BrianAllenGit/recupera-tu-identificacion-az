@@ -1,0 +1,17 @@
+{
+  "name": "Recupera tu identificación · Arizona",
+  "short_name": "Mi ID AZ",
+  "description": "Qué hacer primero si perdiste tu ID o nunca tuviste una en Arizona: costos y ayuda gratis. Español e inglés.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

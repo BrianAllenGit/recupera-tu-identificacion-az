@@ -1,0 +1,23 @@
+# Recupera tu identificación · Arizona (Get your ID back)
+
+> A free, ad-free, zero-tracking one-page tool in Spanish and English for people in Arizona who lost their ID or never had one. It says what to do first, points to the free Homeless ID Project (Phoenix and Tucson) and 211 Arizona, gives the Arizona state ID card fee and who is exempt (from A.R.S. 28-3165 and A.A.C. R17-4-409), and explains how to order an Arizona birth certificate from ADHS ($20) and where to find other states' offices. It is general information, not legal advice. ADOT pages could not be read by our checker, so ADOT's accepted-papers list and current fee are linked, not copied. Checked on 2026-11-30.
+
+## What it is
+- Free help: Homeless ID Project says its services are at no cost to the client; Phoenix location 1125 W Jackson St, Monday to Friday 8 AM to 1 PM; phones (602) 223-3427 (Phoenix) and (520) 739-3165 (Tucson). 211 Arizona: dial 2-1-1, 9 AM to 7 PM daily, English and Spanish.
+- State ID card: $12 unless exempt. Exempt per A.R.S. 28-3165(J): age 65 or older, SSI title XVI recipients, veterans with no residence address or living in a homeless shelter, children in DCS custody.
+- Birth certificate (Arizona): $20, applicants 18 or older and eligible; by mail with a photo ID copy or a notarized signature; ADHS Bureau of Vital Records (602) 364-1300.
+- Other states: CDC Where to Write for Vital Records.
+
+## Key links
+- Page: https://brianallengit.github.io/recupera-tu-identificacion-az/
+- English view: https://brianallengit.github.io/recupera-tu-identificacion-az/?lang=en
+
+## Sources
+- https://homelessidproject.org/i-need-help/
+- https://www.homelessidproject.org/id-service-locations/
+- https://www.homelessidproject.org/contact-us/
+- https://211arizona.org
+- https://www.azleg.gov/ars/28/03165.htm
+- https://www.law.cornell.edu/regulations/arizona/Ariz-Admin-Code-SS-R17-4-409
+- https://www.azdhs.gov/policy-intergovernmental-affairs/vital-records/index.php
+- https://www.cdc.gov/nchs/w2w/index.htm
