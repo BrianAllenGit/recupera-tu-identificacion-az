@@ -9,8 +9,8 @@
 - Other states: CDC Where to Write for Vital Records.
 
 ## Key links
-- Page: https://brianallengit.github.io/recupera-tu-identificacion-az/
-- English view: https://brianallengit.github.io/recupera-tu-identificacion-az/?lang=en
+- Page: https://camino.earth/recupera-tu-identificacion-az/
+- English view: https://camino.earth/recupera-tu-identificacion-az/?lang=en
 
 ## Sources
 - https://homelessidproject.org/i-need-help/

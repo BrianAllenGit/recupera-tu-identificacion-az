@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://brianallengit.github.io/recupera-tu-identificacion-az/sitemap.xml
+Sitemap: https://camino.earth/recupera-tu-identificacion-az/sitemap.xml
